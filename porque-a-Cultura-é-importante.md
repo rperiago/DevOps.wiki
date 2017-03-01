@@ -1,0 +1,1 @@
+Por ser uma Filosofia todos nas equipe tem que colaborar e participar do processo, estabelecer uma cultura é fundamental

@@ -1,0 +1,1 @@
+Tudo que puder e achar relevante automatize

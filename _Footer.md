@@ -1,0 +1,1 @@
+> Quase todo todo matéria aqui foi traduzido de forma livre do curso da [CloudAcademy](https://cloudacademy.com/)

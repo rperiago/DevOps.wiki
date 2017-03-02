@@ -18,3 +18,6 @@ Vejamos algumas técnicas ou ferramentas para ajudar neste processo
 * [Travis CI](https://travis-ci.org/)
 * [GoCd](https://www.gocd.io/)
 * [TeamCity](https://www.jetbrains.com/teamcity/)
+* [Ansible](https://www.ansible.com/)
+* [Chef](https://www.chef.io/)
+* [Puppet](https://puppet.com/)

@@ -11,13 +11,13 @@ tudo ok então podemos colocar em um ambiente de testes. Supondo que seu softwar
 
 ## Deployment Methods
 
-#### Monólitos e microservices
+#### Monólitos e Micro Serviços
 
 #### Servidores mutáveis X imutáveis
 
-#### implantações azul / verde
+#### Entrega azul / verde
 
-#### Canários
+#### Servidor Canário
 
 Vejamos algumas ferramentas para ajudar neste processo
 

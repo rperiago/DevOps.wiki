@@ -7,7 +7,7 @@ executar os testes de aceitação automatizados ou testes de regressão são par
 
 Aqui pode ser executados testes de Carga e segurança.
 
-tudo ok então podemos colocar em produção, e pra isso temos muitas tecnicas
+tudo ok então podemos colocar em um ambiente de testes
 
 * monólitos e microservices
 * Servidores mutáveis X imutáveis

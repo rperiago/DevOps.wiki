@@ -4,8 +4,11 @@ O CI é um processo onde os desenvolvedores confirmam seu código ao longo do di
 
 Ferramentas que podem ajudar na integração continua
 
+* Linters (pylint, jslint, csslint)
+* Versionamento (Git, hooks, post_commit, pre_commit, git flow)
+* Migrations( cuidados e melhores praticas com banco de dados)
 * Testes
-* Linters
+* Ambientes espelhados (Virtual Box , Docker , Vangrant)
 * Jenkins
 
 ### Teste

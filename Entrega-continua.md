@@ -7,7 +7,7 @@ executar os testes de aceitação automatizados ou testes de regressão são par
 
 Aqui pode ser executados testes de Carga e segurança.
 
-tudo ok então podemos colocar em um ambiente de testes
+tudo ok então podemos colocar em um ambiente de testes. Supondo que seu software passa todos os testes manuais, então você está pronto para subir para produção.
 
 * monólitos e microservices
 * Servidores mutáveis X imutáveis

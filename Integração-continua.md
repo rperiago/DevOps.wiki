@@ -4,4 +4,25 @@ O CI é um processo onde os desenvolvedores confirmam seu código ao longo do di
 
 Ferramentas que podem ajudar na integração continua
 
+* Testes
+* Linters
 * Jenkins
+
+### Teste
+
+A uma infinidade de tipos de testes, mas aqui vamos focar nos que são mais úteis na Integração Continua, vamos começar pelos teste unitários.
+
+Os testes unitários são o nível mais granular de testes, uma vez que testam uma única unidade de código. Eles são responsáveis ​​por determinar se suas classes, funções e métodos se comportam da maneira esperada. Testes de unidade precisam ser rápidos para que eles possam fornecer aos desenvolvedores feedback imediato. 
+
+Se um desenvolvedor executa os testes de unidade antes e depois de fazer alterações, eles saberão se uma alteração que eles fizeram causou algum problema. Por isso quero dizer coisas como bancos de dados, sistemas de arquivos, a rede ou qualquer coisa desse tipo. 
+
+Agora, a razão para isso é duas partes. Primeiro, garante que os testes são executados muito rapidamente. Se os testes levam vários minutos para serem executados, os desenvolvedores acabarão por executá-los. Os desenvolvedores precisam ser capazes de fazer continuamente alterações de código e obter feedback imediato sobre se essas mudanças quebrou alguma coisa.
+
+E a segunda razão é que estamos tentando determinar se a lógica no código está executando corretamente. Portanto, neste nível de testes, vamos supor que os recursos externos funcionaram corretamente. Essas coisas serão testadas em um nível mais alto. Vamos dar uma olhada em um teste de unidade real. Primeiro, vamos verificar a funcionalidade que queremos testar.
+
+Aqui temos uma classe de usuário. E nós temos alguns métodos nele. Temos um método para normalizar o nome de um usuário. Um para maiúsculas o nome e outro para criar um URL slug. Vejamos como testar a unidade e ver se podemos verificar se esses métodos se comportam como esperamos que eles façam. 
+
+Neste exemplo, você pode ver que temos uma classe de teste de unidade de usuário e alguns métodos de teste nele. Começamos com o método de configuração. É aqui que podemos executar o código antes de cada teste para que possamos garantir que inicializamos qualquer coisa que possamos precisar. Neste caso, estou enviando uma variável de usuário para uma nova instância de um objeto de usuário. E, em seguida, temos alguns testes para validar que alguns dos métodos na classe de usuário estão funcionando corretamente. Primeiro, testar o método de nome uniforme. Em seguida, o maiúsculas e, finalmente, o slug método. E se corrermos isso, tudo passa.
+
+Assim, testar a este nível fornece um nível de confiança que as funções individuais estão fazendo o que deveriam. Não é incomum para desenvolvedores a luta com a criação de bons testes de unidade. E geralmente isso é porque o código não foi escrito para ser testado unidade. Se o seu código instancia diretamente coisas como conexões de banco de dados dentro de suas classes, então você pode ter que fazer algum código re-factoring para usar coisas como injeção de dependência.
+

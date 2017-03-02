@@ -9,11 +9,18 @@ Aqui pode ser executados testes de Carga e segurança.
 
 tudo ok então podemos colocar em um ambiente de testes. Supondo que seu software passa todos os testes manuais, então você está pronto para subir para produção.
 
-Vejamos algumas técnicas ou ferramentas para ajudar neste processo
+## Deployment Methods
 
-* monólitos e microservices
-* Servidores mutáveis X imutáveis
-* implantações azul / verde e implementações canárias
+### Monólitos e microservices
+
+### Servidores mutáveis X imutáveis
+
+### implantações azul / verde
+
+## Canários
+
+Vejamos algumas ferramentas para ajudar neste processo
+
 * [Jenkins](https://jenkins.io/)
 * [Travis CI](https://travis-ci.org/)
 * [GoCd](https://www.gocd.io/)

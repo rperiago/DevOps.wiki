@@ -1,4 +1,16 @@
-CD significa que você pode pressionar um botão e implantar seu código.
+Entrega continua ou CD 
+A ideia aqui é apertar um botão e implantar seu código onde quiser (Ambiente de homologação, teste ou produção).
 
-CD deve pegar o artefato que foi gerado seu CI e usá-lo no processo de implantação. Ao usar o mesmo artefato ao longo dos diferentes estágios, você reduz o potencial de problemas causados ​​pela criação de seu aplicativo várias vezes ao longo do pipeline.
+A entrega contínua deve começar pela implantação do software em um ambiente de teste que espelhe a produção.
+ 
+executar os testes de aceitação automatizados ou testes de regressão são para garantir que nenhuma nova mudança de código quebrou as funcionalidades existentes. Casos os estes teste falharem então o processo deve parar. O desenvolvedor deve ser notificado automaticamente e alguém deve ser imediatamente designado para resolver esses problemas. Quando os testes de aceitação passarem, então todos os testes não-funcionais automatizados podem ser executados. 
+
+Aqui pode ser executados testes de Carga e segurança.
+
+tudo ok então podemos colocar em produção, e pra isso temos muitas tecnicas
+
+* monólitos e microservices
+* Servidores mutáveis X imutáveis
+* implantações azul / verde e implementações canárias
+* ferramentas
 

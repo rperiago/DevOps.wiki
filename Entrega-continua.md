@@ -11,13 +11,24 @@ tudo ok então podemos colocar em um ambiente de testes. Supondo que seu softwar
 
 ## Deployment Methods
 
+#### Entrega azul / verde
+
+As cores Azul e Verde são apenas marcadores de posição para representar um grupo de servidores.
+A estratégia azul/verde ajuda a subir novos lançamentos, minimizando o tempo de inatividade.
+Você tem dois ambientes, chamados verde e azul. E você tem um roteador para escolher qual esta online.
+
+#### Servidor Canário
+
+Um Servidor Canário funciona como um canário das minas de Carvão, é um servidor onde colocamos uma certa porcentagem do trafego apenas para verificar seu comportamento e verificar se o novo release sobrevive.
+
 #### Monólitos e Micro Serviços
 
 #### Servidores mutáveis X imutáveis
 
-#### Entrega azul / verde
+Como gerenciar seus servidores, como você gerencia os softwares em execução neles?
 
-#### Servidor Canário
+
+
 
 Vejamos algumas ferramentas para ajudar neste processo
 

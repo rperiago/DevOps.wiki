@@ -2,7 +2,7 @@ Cultura são os valores, crenças e comportamentos de um grupo/equipe, a visão,
 
 DevOps vai de Filosofia a modismo sem uma cultura para apoia-lo.
 
-Quais são as mudanças culturais necessárias para apoiar o DevOps? Automação e métricas são princípios essenciais pra uma mudança Devops.
+Pessoas e processos são mais importantes. Se a cultura não estiver presente, qualquer tentativa de automação está destinada a falhar.
 
 Porque a Cultura é tão importante, para que a equipe como um todo trabalhe junto em todas as etapas Desenvolvimento, Implantação e Operações, e nunca mas nunca isolar estas etapas ou equipes.
 

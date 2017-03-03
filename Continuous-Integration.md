@@ -1,8 +1,10 @@
 ## Continuous Integration, ou CI. 
 
-A CI ajuda com os objetivos de eficiência em nosso desenvolvimento, implantação e pipeline operacional, e o objetivo de um software de qualidade superior.
+A CI ajuda com os objetivos de eficiência em nosso desenvolvimento, implantação,  pipeline operacional e o objetivo de um software de qualidade.
 
 O CI é um processo onde os desenvolvedores confirmam seu código ao longo do dia para um repositório compartilhado e cada commit é automaticamente construído e testado, e os resultados são enviados aos desenvolvedores. Ao criar e testar automaticamente cada commit, você pode identificar erros imediatamente.
+
+
 
 Ferramentas que podem ajudar na integração continua
 
@@ -11,9 +13,20 @@ Ferramentas que podem ajudar na integração continua
 * Migrations( cuidados e melhores praticas com banco de dados)
 * Testes
 * Ambientes espelhados (Virtual Box , Docker , Vangrant)
-* Jenkins
+* Automatizando o build (Jenkins)
 
-### Teste
+## Versionamento
+
+Entrega contínua e uma Cultura _DevOps_ exigem disciplina e colaboração. O processo de entrega de uma equipe disciplinada sempre começa com um _commit_.
+
+Algumas dicas para um bom uso de versinamento
+
+* commits de pequenas mudanças
+* usar um plugin ou metodologia para ajudar a organizar melhor suas colaborações, _git-flow_ é um bom exemplo disso
+* Hooks de pre e pós commit
+
+
+### Testes
 
 A uma infinidade de tipos de testes, mas aqui vamos focar nos que são mais úteis na Integração Continua, vamos começar pelos teste unitários.
 

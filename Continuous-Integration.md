@@ -22,7 +22,7 @@ Entrega contínua e uma Cultura _DevOps_ exigem disciplina e colaboração. O
 Algumas dicas para um bom uso de versinamento
 
 * commits de pequenas mudanças
-* usar um plugin ou metodologia para ajudar a organizar melhor suas colaborações, _git-flow_ é um bom exemplo disso
+* usar um plugin ou metodologia para ajudar a organizar melhor suas colaborações, _[git flow](https://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html)_ é um bom exemplo disso
 * Hooks de pre e pós commit
 * [Versionamento Semântico](http://semver.org/lang/pt-BR/#versionamento-semntico-200)
 

@@ -1,4 +1,5 @@
-Entrega continua ou CD 
+## Continuous delivery ou CD 
+
 A ideia aqui é apertar um botão e implantar seu código onde quiser (Ambiente de homologação, teste ou produção).
 
 A entrega contínua deve começar pela implantação do software em um ambiente de teste que espelhe a produção.

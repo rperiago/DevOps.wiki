@@ -30,8 +30,9 @@ Algumas dicas para um bom uso de versinamento
 
 ### Testes
 
-* Testes de unidade: 
+* Testes de unidade:
 > práticas como TDD [3] e refatoração [10] dão bastante ênfase nesse tipo de teste, que exercita unidades de código iso- ladamente sem a necessidade de subir e aplicação inteira. Esses testes geralmente rodam bem rápido – na ordem de milissegundos – podendo ser executados com bastante frequência e fornecendo o melhor tipo de feedback para os desenvolvedores.
+
 * Testes de integração ou testes de componente:
 > exercitam uma parte da aplicação ou como ela se integra com suas dependências, por exem- plo: um banco de dados, um serviço REST, uma  la de mensagens, ou até mesmo os frameworks e bibliotecas utilizados. Dependendo do componente que está sendo testado, a execução desses testes podem exigir que partes do sistema estejam rodando.
 

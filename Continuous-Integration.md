@@ -15,7 +15,7 @@ Ferramentas que podem ajudar na integração continua
 * Ambientes espelhados (Virtual Box , Docker , Vangrant)
 * Automatizando o build (Jenkins)
 
-## Versionamento
+### Versionamento
 
 Entrega contínua e uma Cultura _DevOps_ exigem disciplina e colaboração. O processo de entrega de uma equipe disciplinada sempre começa com um _commit_.
 
@@ -26,8 +26,17 @@ Algumas dicas para um bom uso de versinamento
 * Hooks de pre e pós commit
 * [Versionamento Semântico](http://semver.org/lang/pt-BR/#versionamento-semntico-200)
 
+### Automatizando o build
 
 ### Testes
+
+* Testes de unidade: 
+> práticas como TDD [3] e refatoração [10] dão bastante ênfase nesse tipo de teste, que exercita unidades de código iso- ladamente sem a necessidade de subir e aplicação inteira. Esses testes geralmente rodam bem rápido – na ordem de milissegundos – podendo ser executados com bastante frequência e fornecendo o melhor tipo de feedback para os desenvolvedores.
+* Testes de integração ou testes de componente: 
+> exercitam uma parte da aplicação ou como ela se integra com suas dependências, por exem- plo: um banco de dados, um serviço REST, uma  la de mensagens, ou até mesmo os frameworks e bibliotecas utilizados. Dependendo do componente que está sendo testado, a execução desses testes podem exigir que partes do sistema estejam rodando.
+
+* Testes funcionais ou testes de aceitação: 
+> exercitam as funcionalidades do sistema como um todo, do ponto de vista externo. Geralmente este tipo de teste exercita a interface gráfica ou simula a interação com o sistema do ponto de vista de um usuário. Esses testes geralmente são mais lentos pois exigem que a maior parte do sistema esteja rodando.
 
 A uma infinidade de tipos de testes, mas aqui vamos focar nos que são mais úteis na Integração Continua, vamos começar pelos teste unitários.
 

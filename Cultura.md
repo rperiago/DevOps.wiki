@@ -10,5 +10,6 @@ Porque a Cultura é tão importante, para que a equipe como um todo trabalhe jun
 
 Com tudo isso é importante lembrar que todos dividimos a responsabilidade. A Filosofia DevOps vem para derrubar a culpa.
 
+A colaboração e o compartilhamento de ideias e conhecimento ajudam a criar a cultura necessária para o sucesso com DevOps.
 
 

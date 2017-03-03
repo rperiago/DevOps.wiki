@@ -32,7 +32,9 @@ Este processo se beneficia muito da automação um dos fundamentos da cultura _D
 
 Podemos fazer uso de ferramentas ou scripts para automatizar este processos exemplo:
 
-* Jenkins 
+* [Jenkins](https://jenkins.io/)
+* [Travis CI](https://travis-ci.org/)
+* [TeamCity](https://www.jetbrains.com/teamcity/)
 
 Scripts escritos em qualquer linguagens como:
 
